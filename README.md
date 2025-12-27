@@ -45,21 +45,25 @@ Example:
 python3 compress_media.py -d ./my_media -o ./compressed_media -v -m 1000000 -heic-quality 90 -resize 50 -quality 50 -vcodec libx265 -crf 24 -s half
 ```
 
-### Common Arguments
+## Arguments
+
+#### Common
 - `-d`, `--data`: Input file or directory.
 - `-o`, `--out`: Output file or directory. (Default: Same as input)
 - `-m`, `--minsize`: Minimum file size in bytes to compress. Smaller files are copied as-is.
 - `-v`, `--verbose`: Enable verbose output.
 
-### HEIC Conversion
+#### HEIC to JPG Conversion
 - `--heic-quality`: Quality for HEIC conversion (0-100, default `90`).
 
-### Image Compression
+#### Image Compression
 - `-resize`: Resize image (e.g. `50` for 50% of original size).
 - `-quality`: Quality of converted file (integer in [0, 100]). Default = 50.
 
-### Video Compression
+#### Video Compression
 - `-vcodec`: Video codec (default `libx265`).
 - `-crf`: Constant Rate Factor (default `24`).
 - `-s`, `--scale`: Scale preset (`same`, `half`, `third`, `quarter`, `fifth`). Default = `half`.
 - `-vf`: FFmpeg video filter string (overrides scale preset). Default = `None`.
+
+Note: The tool only processes media files (images and videos). All other unsupported files are copied over directly. Any file smaller than `--minsize` is copied over directly.
