@@ -1,9 +1,12 @@
 # CompressMedia
 
-CompressMedia is a unified tool for media processing, combining image conversion from HEIC/HEIF to JPG, image compression, and video compression into a single utility.
+CompressMedia is a unified tool for media processing, combining image conversion from HEIC/HEIF to JPG, image compression, and video compression into a single utility. This tool unifies the following repositories into a single repo:
+1) [CompressPics](https://github.com/nitinkamra1992/CompressPics),
+2) [CompressVids](https://github.com/nitinkamra1992/CompressVids), and
+3) [heic2jpg](https://github.com/nitinkamra1992/heic2jpg).
 
 ## Features
-- **Image Conversion**: Automatically converts HEIC/HEIF images to JPG.
+- **Image Conversion**: Automatically converts HEIC/HEIF images to JPG using `heif-convert`.
 - **Image Compression**: Compresses images (JPG, PNG, etc.) using `imagemagick`.
 - **Video Compression**: Compresses videos using `ffmpeg`.
 - **Recursive Processing**: Can process entire directories recursively.
@@ -15,7 +18,7 @@ CompressMedia is a unified tool for media processing, combining image conversion
 Ensure the following system tools are installed:
 - [ImageMagick](https://imagemagick.org/) (for `convert`)
 - [FFmpeg](https://ffmpeg.org/) (for `ffmpeg`)
-- [libheif](https://github.com/strukturag/libheif) (specifically `heif-convert`)
+- [libheif](https://github.com/NeverMendel/heif-convert) (specifically `heif-convert`)
 
 Commands:
 ```bash
